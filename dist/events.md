@@ -1,7 +1,7 @@
 # 🪐 プラネタリウム最新イベント・上映プログラム一覧
 
-> 最終自動更新: 2026年12月03日 01:27  
-> 掲載件数: **114** 件 (うち開催中: **50** 件)
+> 最終自動更新: 2026年12月04日 05:46  
+> 掲載件数: **115** 件 (うち開催中: **50** 件)
 
 全国の主要プラネタリウムおよびドームシアターの最新上映・特別イベント情報です。
 
@@ -10,19 +10,34 @@
 ## 🆕 最近追加された新着イベント（Pick Up）
 
 
+- **[星宙の上のキセキ ～地球へ繋がるめぐり逢い～ songs by ORANGE RANGE](https://planetarium.konicaminolta.jp/program/hoshizoranoue/)**
+  - 会場: プラネタリアYOKOHAMA / 満天NAGOYA (東京・神奈川・愛知) / 状態: `NEW` / 追加日: `2026-12-04`
+
+- **[星空の下のキセキ ～宙から繋がるめぐり逢い～ songs by ORANGE RANGE](https://planetarium.konicaminolta.jp/program/hoshizoranoshita/)**
+  - 会場: プラネタリアTOKYO(有楽町) / 満天(池袋) / 天空(押上) (東京・神奈川・愛知) / 状態: `NEW` / 追加日: `2026-12-04`
+
+- **[空と季節のコンサートvol.3「プラネタリウムで悠久の音色を楽しむ新年」編](https://www.walkerplus.com/event/ar0727e617519/)**
+  - 会場: 各地のプラネタリウム (大阪府) / 状態: `開催中` / 追加日: `2026-12-04`
+
+- **[【コニカミノルタプラネタリウム初】 光学式プラネタリウムとLEDプラネタリウムのそれぞれの特徴を生かした新発想の連動作品が登場！アーティストはORANGE RANGE](https://planetarium.konicaminolta.jp/event/meguriai/)**
+  - 会場: コニカミノルタプラネタリウム (首都圏・愛知) / 状態: `注目` / 追加日: `2026-12-04`
+
+- **[【満天NAGOYA】元旦限定500円割引キャンペーン開催！](https://planetarium.konicaminolta.jp/event/newyear2027_manten-nagoya/)**
+  - 会場: プラネタリウム満天NAGOYA (愛知県) / 状態: `注目` / 追加日: `2026-12-04`
+
 - **[プラネタリウム特別投影 星空リラクゼーション「クリスマスの星空」](https://www.walkerplus.com/event/ar0311e626256/)**
   - 会場: 各地のプラネタリウム (埼玉県) / 状態: `開催中` / 追加日: `2026-12-03`
-
-- **[天文講演会「日食観測家のお話しと映像によるスペイン皆既日食と南極皆既日食」](https://www.walkerplus.com/event/ar0313e626125/)**
-  - 会場: 各地のプラネタリウム (東京都 足立区) / 状態: `開催中` / 追加日: `2026-12-01`
 
 - **[天体観望会「冬の星空と月と惑星を見よう！」](https://www.walkerplus.com/event/ar0834e626214/)**
   - 会場: 各地のプラネタリウム (広島県) / 状態: `開催中` / 追加日: `2026-12-01`
 
-- **[大人のためのプラネタリウム 生解説＆ライブ 星とピアノ](https://www.walkerplus.com/event/ar0313e625981/)**
-  - 会場: 各地のプラネタリウム (東京都 足立区) / 状態: `開催中` / 追加日: `2026-11-30`
+- **[天文講演会「日食観測家のお話しと映像によるスペイン皆既日食と南極皆既日食」](https://www.walkerplus.com/event/ar0313e626125/)**
+  - 会場: 各地のプラネタリウム (東京都 足立区) / 状態: `開催中` / 追加日: `2026-12-01`
 
 - **[キッチン・ワルツのこども星空劇場「雪の女王」](https://www.walkerplus.com/event/ar0313e625982/)**
+  - 会場: 各地のプラネタリウム (東京都 足立区) / 状態: `開催中` / 追加日: `2026-11-30`
+
+- **[大人のためのプラネタリウム 生解説＆ライブ 星とピアノ](https://www.walkerplus.com/event/ar0313e625981/)**
   - 会場: 各地のプラネタリウム (東京都 足立区) / 状態: `開催中` / 追加日: `2026-11-30`
 
 - **[天文マジック クリスマス ～パーティを楽しむマジく！～](https://www.walkerplus.com/event/ar0313e625718/)**
@@ -31,26 +46,72 @@
 - **[あすたむ天文教室「星はどこで生まれ、どこへ行く？ 冬の星空でたどる星の一生」](https://www.walkerplus.com/event/ar0936e624747/)**
   - 会場: 各地のプラネタリウム (徳島県) / 状態: `開催中` / 追加日: `2026-11-28`
 
-- **[「銀河鉄道の夜」LEDドーム用リマスター版](https://planetarium.konicaminolta.jp/program/gingatetudou/)**
-  - 会場: プラネタリアYOKOHAMA (東京・神奈川・愛知) / 状態: `NEW` / 追加日: `2026-11-27`
 
-- **[日光くじらの星空観察会](https://www.walkerplus.com/event/ar0309e625458/)**
-  - 会場: 各地のプラネタリウム (栃木県 日光市) / 状態: `開催中` / 追加日: `2026-11-27`
+---
 
-- **[岡本太郎が見上げた星空―万博前夜・中南米への旅路](https://www.walkerplus.com/event/ar0314e625331/)**
-  - 会場: 各地のプラネタリウム (神奈川県) / 状態: `開催中` / 追加日: `2026-11-27`
+## 🌟 全掲載イベント一覧 (115件)
 
-- **[【プラネタリアYOKOHAMA】ショップにて 「DIAMOND NAIL（オリオンの宝箱）」プレゼントキャンペーン開催！](https://planetarium.konicaminolta.jp/event/phamcp_nail/)**
-  - 会場: プラネタリアYOKOHAMA (神奈川県) / 状態: `注目` / 追加日: `2026-11-27`
 
-- **[「水の惑星 -星の旅シリーズ-」](https://planetarium.konicaminolta.jp/program/mizunowakusei/)**
-  - 会場: 天空(押上) (東京・神奈川・愛知) / 状態: `NEW` / 追加日: `2026-11-26`
+### [空と季節のコンサートvol.3「プラネタリウムで悠久の音色を楽しむ新年」編](https://www.walkerplus.com/event/ar0727e617519/)
+- **会場**: 各地のプラネタリウム (大阪府)
+- **期間**: 2027年1月17日(日)
+- **状態 / ジャンル**: `開催中` | `ライブ・音楽イベント`
+- **概要**: 見て、聴いて、季節を味わうコンサート
+- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0727e617519/) (情報元: ウォーカープラス)
+
+
+![空と季節のコンサートvol.3「プラネタリウムで悠久の音色を楽しむ新年」編](https://ms-cache.walkerplus.com/walkertouch/wtd/event/19/l/617519.jpg)
 
 
 ---
 
-## 🌟 全掲載イベント一覧 (114件)
+### [星宙の上のキセキ ～地球へ繋がるめぐり逢い～ songs by ORANGE RANGE](https://planetarium.konicaminolta.jp/program/hoshizoranoue/)
+- **会場**: プラネタリアYOKOHAMA / 満天NAGOYA (東京・神奈川・愛知)
+- **期間**: 上映中（詳細は公式スケジュール参照）
+- **状態 / ジャンル**: `NEW` | `プラネタリウム`
+- **概要**: 上映館/期間
+- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/program/hoshizoranoue/) (情報元: コニカミノルタ公式)
 
+
+![星宙の上のキセキ ～地球へ繋がるめぐり逢い～ songs by ORANGE RANGE](https://planetarium.konicaminolta.jp/wp-content/uploads/261106_uenokiseki_KV_1130_1600.png)
+
+
+---
+
+### [星空の下のキセキ ～宙から繋がるめぐり逢い～ songs by ORANGE RANGE](https://planetarium.konicaminolta.jp/program/hoshizoranoshita/)
+- **会場**: プラネタリアTOKYO(有楽町) / 満天(池袋) / 天空(押上) (東京・神奈川・愛知)
+- **期間**: 上映中（詳細は公式スケジュール参照）
+- **状態 / ジャンル**: `NEW` | `プラネタリウム`
+- **概要**: 上映館/期間
+- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/program/hoshizoranoshita/) (情報元: コニカミノルタ公式)
+
+
+![星空の下のキセキ ～宙から繋がるめぐり逢い～ songs by ORANGE RANGE](https://planetarium.konicaminolta.jp/wp-content/uploads/261106_shitanokiseki_KV_1130_1600.png)
+
+
+---
+
+### [【コニカミノルタプラネタリウム初】 光学式プラネタリウムとLEDプラネタリウムのそれぞれの特徴を生かした新発想の連動作品が登場！アーティストはORANGE RANGE](https://planetarium.konicaminolta.jp/event/meguriai/)
+- **会場**: コニカミノルタプラネタリウム (首都圏・愛知)
+- **期間**: 最新イベント・期間限定
+- **状態 / ジャンル**: `注目` | `特別イベント`
+- **概要**: イベント 2026年12月3日
+- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/event/meguriai/) (情報元: コニカミノルタ公式)
+
+
+
+---
+
+### [【満天NAGOYA】元旦限定500円割引キャンペーン開催！](https://planetarium.konicaminolta.jp/event/newyear2027_manten-nagoya/)
+- **会場**: プラネタリウム満天NAGOYA (愛知県)
+- **期間**: 最新イベント・期間限定
+- **状態 / ジャンル**: `注目` | `特別イベント`
+- **概要**: 割引 2026年12月3日
+- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/event/newyear2027_manten-nagoya/) (情報元: コニカミノルタ公式)
+
+
+
+---
 
 ### [プラネタリウム特別投影 星空リラクゼーション「クリスマスの星空」](https://www.walkerplus.com/event/ar0311e626256/)
 - **会場**: 各地のプラネタリウム (埼玉県)
@@ -61,19 +122,6 @@
 
 
 ![プラネタリウム特別投影 星空リラクゼーション「クリスマスの星空」](https://ms-cache.walkerplus.com/walkertouch/wtd/event/56/l/626256.jpg)
-
-
----
-
-### [天文講演会「日食観測家のお話しと映像によるスペイン皆既日食と南極皆既日食」](https://www.walkerplus.com/event/ar0313e626125/)
-- **会場**: 各地のプラネタリウム (東京都 足立区)
-- **期間**: 2026年12月27日(日)
-- **状態 / ジャンル**: `開催中` | `入場無料`
-- **概要**: 天文講演会
-- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0313e626125/) (情報元: ウォーカープラス)
-
-
-![天文講演会「日食観測家のお話しと映像によるスペイン皆既日食と南極皆既日食」](https://ms-cache.walkerplus.com/walkertouch/wtd/event/25/l/626125.jpg)
 
 
 ---
@@ -91,15 +139,15 @@
 
 ---
 
-### [大人のためのプラネタリウム 生解説＆ライブ 星とピアノ](https://www.walkerplus.com/event/ar0313e625981/)
+### [天文講演会「日食観測家のお話しと映像によるスペイン皆既日食と南極皆既日食」](https://www.walkerplus.com/event/ar0313e626125/)
 - **会場**: 各地のプラネタリウム (東京都 足立区)
-- **期間**: 2026年12月18日(金)
-- **状態 / ジャンル**: `開催中` | `体験イベント・アクティビティ`
-- **概要**: 大人の雰囲気を楽しもう！
-- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0313e625981/) (情報元: ウォーカープラス)
+- **期間**: 2026年12月27日(日)
+- **状態 / ジャンル**: `開催中` | `入場無料`
+- **概要**: 天文講演会
+- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0313e626125/) (情報元: ウォーカープラス)
 
 
-![大人のためのプラネタリウム 生解説＆ライブ 星とピアノ](https://ms-cache.walkerplus.com/walkertouch/wtd/event/81/l/625981.jpg)
+![天文講演会「日食観測家のお話しと映像によるスペイン皆既日食と南極皆既日食」](https://ms-cache.walkerplus.com/walkertouch/wtd/event/25/l/626125.jpg)
 
 
 ---
@@ -113,6 +161,19 @@
 
 
 ![キッチン・ワルツのこども星空劇場「雪の女王」](https://ms-cache.walkerplus.com/walkertouch/wtd/event/82/l/625982.jpg)
+
+
+---
+
+### [大人のためのプラネタリウム 生解説＆ライブ 星とピアノ](https://www.walkerplus.com/event/ar0313e625981/)
+- **会場**: 各地のプラネタリウム (東京都 足立区)
+- **期間**: 2026年12月18日(金)
+- **状態 / ジャンル**: `開催中` | `体験イベント・アクティビティ`
+- **概要**: 大人の雰囲気を楽しもう！
+- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0313e625981/) (情報元: ウォーカープラス)
+
+
+![大人のためのプラネタリウム 生解説＆ライブ 星とピアノ](https://ms-cache.walkerplus.com/walkertouch/wtd/event/81/l/625981.jpg)
 
 
 ---
@@ -571,19 +632,6 @@
 
 ---
 
-### [【ラスト上映】中森明菜 ザ・ステージ・プラネタリウム](https://planetarium.konicaminolta.jp/program/akinanakamori/)
-- **会場**: プラネタリアTOKYO(有楽町) (東京・神奈川・愛知)
-- **期間**: 上映中（詳細は公式スケジュール参照）
-- **状態 / ジャンル**: `NEW` | `特別プログラム`
-- **概要**: 上映館/期間
-- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/program/akinanakamori/) (情報元: コニカミノルタ公式)
-
-
-![【ラスト上映】中森明菜 ザ・ステージ・プラネタリウム](https://planetarium.konicaminolta.jp/wp-content/uploads/AkinaNakakamori_KV_main.jpg)
-
-
----
-
 ### [プラネタリウム 星空ツアー「今夜の星空と『もっと楽しむ! 冬の星空』」](https://www.walkerplus.com/event/ar0834e611680/)
 - **会場**: 各地のプラネタリウム (広島県)
 - **期間**: 2026年10月18日(日)～2027年1月17日(日)
@@ -610,6 +658,19 @@
 
 ---
 
+### [倉敷科学センター 天体観望会（12月）](https://www.walkerplus.com/event/ar0833e611041/)
+- **会場**: 各地のプラネタリウム (岡山県 倉敷市)
+- **期間**: 2026年12月5日(土)
+- **状態 / ジャンル**: `開催中` | `入場無料`
+- **概要**: 季節の天体を天体望遠鏡で観測
+- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0833e611041/) (情報元: ウォーカープラス)
+
+
+![倉敷科学センター 天体観望会（12月）](https://ms-cache.walkerplus.com/walkertouch/wtd/event/41/l/611041.jpg)
+
+
+---
+
 ### [久住高原星空の巡り（12月）](https://www.walkerplus.com/event/ar1044e610845/)
 - **会場**: 各地のプラネタリウム (大分県)
 - **期間**: 2026年12月19日(土)
@@ -632,32 +693,6 @@
 
 
 ![天体観望会 in くにさき2026Winter](https://ms-cache.walkerplus.com/walkertouch/wtd/event/31/l/616731.jpg)
-
-
----
-
-### [倉敷科学センター 天体観望会（12月）](https://www.walkerplus.com/event/ar0833e611041/)
-- **会場**: 各地のプラネタリウム (岡山県 倉敷市)
-- **期間**: 2026年12月5日(土)
-- **状態 / ジャンル**: `開催中` | `入場無料`
-- **概要**: 季節の天体を天体望遠鏡で観測
-- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0833e611041/) (情報元: ウォーカープラス)
-
-
-![倉敷科学センター 天体観望会（12月）](https://ms-cache.walkerplus.com/walkertouch/wtd/event/41/l/611041.jpg)
-
-
----
-
-### [空と季節のコンサートvol.3 「プラネタリウムで悠久の音色を楽しむ新年」編](https://www.walkerplus.com/event/ar0727e617519/)
-- **会場**: 各地のプラネタリウム (大阪府)
-- **期間**: 2027年1月17日(日)
-- **状態 / ジャンル**: `開催中` | `ライブ・音楽イベント`
-- **概要**: 見て、聴いて、季節を味わうコンサート
-- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0727e617519/) (情報元: ウォーカープラス)
-
-
-![空と季節のコンサートvol.3 「プラネタリウムで悠久の音色を楽しむ新年」編](https://ms-cache.walkerplus.com/walkertouch/wtd/event/19/l/617519.jpg)
 
 
 ---
@@ -894,19 +929,6 @@
 
 ---
 
-### [【特別上映】クイーン – QUEEN -HEAVEN-](https://planetarium.konicaminolta.jp/program/queen/)
-- **会場**: プラネタリアTOKYO(有楽町) (東京・神奈川・愛知)
-- **期間**: 上映中（詳細は公式スケジュール参照）
-- **状態 / ジャンル**: `終了間近` | `特別プログラム`
-- **概要**: 上映館/期間
-- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/program/queen/) (情報元: コニカミノルタ公式)
-
-
-![【特別上映】クイーン – QUEEN -HEAVEN-](https://planetarium.konicaminolta.jp/wp-content/uploads/「QUEEN-HEAVEN-」作品写真小.jpg)
-
-
----
-
 ### [【キャリア採用】星空と感動をつくる仲間を募集しています](https://planetarium.konicaminolta.jp/event/gijutsu_recruit/)
 - **会場**: コニカミノルタプラネタリウム (首都圏・愛知)
 - **期間**: 最新イベント・期間限定
@@ -1122,17 +1144,6 @@
 - **状態 / ジャンル**: `注目` | `特別イベント`
 - **概要**: イベント 2025年12月18日
 - **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/event/valentine/) (情報元: コニカミノルタ公式)
-
-
-
----
-
-### [【満天NAGOYA】元旦限定500円割引キャンペーン開催！](https://planetarium.konicaminolta.jp/event/newyear_manten-nagoya/)
-- **会場**: プラネタリウム満天NAGOYA (愛知県)
-- **期間**: 最新イベント・期間限定
-- **状態 / ジャンル**: `注目` | `特別イベント`
-- **概要**: 割引 2025年12月15日
-- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/event/newyear_manten-nagoya/) (情報元: コニカミノルタ公式)
 
 
 

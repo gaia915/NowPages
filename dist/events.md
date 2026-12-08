@@ -1,7 +1,7 @@
 # 🪐 プラネタリウム最新イベント・上映プログラム一覧
 
-> 最終自動更新: 2026年12月07日 11:08  
-> 掲載件数: **117** 件 (うち開催中: **52** 件)
+> 最終自動更新: 2026年12月08日 15:55  
+> 掲載件数: **118** 件 (うち開催中: **55** 件)
 
 全国の主要プラネタリウムおよびドームシアターの最新上映・特別イベント情報です。
 
@@ -9,6 +9,12 @@
 
 ## 🆕 最近追加された新着イベント（Pick Up）
 
+
+- **[Planetarium Concert(プラネタリウムコンサート) -モネを巡るクラシック-(追加公演)](https://www.walkerplus.com/event/ar0313e584514/)**
+  - 会場: コニカミノルタプラネタリアTOKYO (東京都 千代田区) / 状態: `開催中` / 追加日: `2026-12-08`
+
+- **[星空教室 ～冬の星座～](https://www.walkerplus.com/event/ar1040e627135/)**
+  - 会場: 各地のプラネタリウム (福岡県 久留米市) / 状態: `開催中` / 追加日: `2026-12-08`
 
 - **[特別上映会「サカナクション グッドナイト・プラネタリウム」](https://www.walkerplus.com/event/ar1040e626916/)**
   - 会場: 各地のプラネタリウム (福岡県) / 状態: `開催中` / 追加日: `2026-12-06`
@@ -40,17 +46,37 @@
 - **[星空案内イベント「飛鳥の宙」-KATSURAGI STAR GATE-](https://www.walkerplus.com/event/ar0729e626603/)**
   - 会場: 各地のプラネタリウム (奈良県) / 状態: `開催中` / 追加日: `2026-12-04`
 
-- **[【コニカミノルタプラネタリウム初】 光学式プラネタリウムとLEDプラネタリウムのそれぞれの特徴を生かした新発想の連動作品が登場！アーティストはORANGE RANGE](https://planetarium.konicaminolta.jp/event/meguriai/)**
-  - 会場: コニカミノルタプラネタリウム (首都圏・愛知) / 状態: `注目` / 追加日: `2026-12-04`
 
-- **[【満天NAGOYA】元旦限定500円割引キャンペーン開催！](https://planetarium.konicaminolta.jp/event/newyear2027_manten-nagoya/)**
-  - 会場: プラネタリウム満天NAGOYA (愛知県) / 状態: `注目` / 追加日: `2026-12-04`
+---
+
+## 🌟 全掲載イベント一覧 (118件)
+
+
+### [Planetarium Concert(プラネタリウムコンサート) -モネを巡るクラシック-(追加公演)](https://www.walkerplus.com/event/ar0313e584514/)
+- **会場**: コニカミノルタプラネタリアTOKYO (東京都 千代田区)
+- **期間**: 2026年12月5日(土)・6日(日)、13日(日)、19日(土)・20日(日)
+- **状態 / ジャンル**: `開催中` | `ライブ・音楽イベント`
+- **概要**: 12月に5日間限定の再追加公演が決定
+- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0313e584514/) (情報元: ウォーカープラス)
+
+
+![Planetarium Concert(プラネタリウムコンサート) -モネを巡るクラシック-(追加公演)](https://ms-cache.walkerplus.com/walkertouch/wtd/event/14/l/584514_2.jpg)
 
 
 ---
 
-## 🌟 全掲載イベント一覧 (117件)
+### [星空教室 ～冬の星座～](https://www.walkerplus.com/event/ar1040e627135/)
+- **会場**: 各地のプラネタリウム (福岡県 久留米市)
+- **期間**: 2027年1月24日(日)・31日(日)
+- **状態 / ジャンル**: `開催中` | `講演会・トークショー`
+- **概要**: 「オリオン座」から星座をさがそう！
+- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar1040e627135/) (情報元: ウォーカープラス)
 
+
+![星空教室 ～冬の星座～](https://ms-cache.walkerplus.com/walkertouch/wtd/event/35/l/627135.jpg)
+
+
+---
 
 ### [特別上映会「サカナクション グッドナイト・プラネタリウム」](https://www.walkerplus.com/event/ar1040e626916/)
 - **会場**: 各地のプラネタリウム (福岡県)
@@ -404,17 +430,6 @@
 
 
 ![星空と音楽の時間～バレンタインソング特集～](https://ms-cache.walkerplus.com/walkertouch/wtd/event/52/l/624752.jpg)
-
-
----
-
-### [Planetarium Concert -all contents-](https://planetarium.konicaminolta.jp/event/planetarium-concert/)
-- **会場**: コニカミノルタプラネタリウム (首都圏・愛知)
-- **期間**: 最新イベント・期間限定
-- **状態 / ジャンル**: `注目` | `特別イベント`
-- **概要**: イベント 2026年4月12日
-- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/event/planetarium-concert/) (情報元: コニカミノルタ公式)
-
 
 
 ---
@@ -827,19 +842,6 @@
 
 ---
 
-### [Twinkle Seven Stars ～満天のプレゼント～ from なにわ男子](https://planetarium.konicaminolta.jp/program/naniwadanshi/)
-- **会場**: プラネタリアTOKYO(有楽町) / 満天(池袋) / 天空(押上) / プラネタリアYOKOHAMA / 満天NAGOYA (東京・神奈川・愛知)
-- **期間**: 上映中（詳細は公式スケジュール参照）
-- **状態 / ジャンル**: `NEW` | `特別プログラム`
-- **概要**: 上映館/期間
-- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/program/naniwadanshi/) (情報元: コニカミノルタ公式)
-
-
-![Twinkle Seven Stars ～満天のプレゼント～ from なにわ男子](https://planetarium.konicaminolta.jp/wp-content/uploads/TwinkleSevenStars_KV_0911_rvs.jpg)
-
-
----
-
 ### [プラネタリウム ドラえもん 時間のひみつ](https://planetarium.konicaminolta.jp/program/doraemon2026/)
 - **会場**: 満天(池袋) / 天空(押上) / プラネタリアYOKOHAMA / 満天NAGOYA (東京・神奈川・愛知)
 - **期間**: 上映中（詳細は公式スケジュール参照）
@@ -940,6 +942,19 @@
 
 
 ![プラネタリウム ムーンベース 月面基地のミライ](https://ms-cache.walkerplus.com/walkertouch/wtd/event/88/l/601688.jpg)
+
+
+---
+
+### [Twinkle Seven Stars ～満天のプレゼント～ from なにわ男子](https://planetarium.konicaminolta.jp/program/naniwadanshi/)
+- **会場**: プラネタリアTOKYO(有楽町) / 満天(池袋) / 天空(押上) / プラネタリアYOKOHAMA / 満天NAGOYA (東京・神奈川・愛知)
+- **期間**: 上映中（詳細は公式スケジュール参照）
+- **状態 / ジャンル**: `上映中` | `特別プログラム`
+- **概要**: 上映館/期間
+- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/program/naniwadanshi/) (情報元: コニカミノルタ公式)
+
+
+![Twinkle Seven Stars ～満天のプレゼント～ from なにわ男子](https://planetarium.konicaminolta.jp/wp-content/uploads/TwinkleSevenStars_KV_0911_rvs.jpg)
 
 
 ---

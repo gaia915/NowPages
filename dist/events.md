@@ -1,7 +1,7 @@
 # 🪐 プラネタリウム最新イベント・上映プログラム一覧
 
-> 最終自動更新: 2026年12月09日 14:10  
-> 掲載件数: **119** 件 (うち開催中: **56** 件)
+> 最終自動更新: 2026年12月10日 18:04  
+> 掲載件数: **120** 件 (うち開催中: **56** 件)
 
 全国の主要プラネタリウムおよびドームシアターの最新上映・特別イベント情報です。
 
@@ -9,6 +9,12 @@
 
 ## 🆕 最近追加された新着イベント（Pick Up）
 
+
+- **[イマーシブ プラネタリウム ―北斎―](https://planetarium.konicaminolta.jp/program/immersive_hokusai/)**
+  - 会場: プラネタリアTOKYO(有楽町) (東京・神奈川・愛知) / 状態: `NEW` / 追加日: `2026-12-10`
+
+- **[水の惑星 -星の旅シリーズ-](https://planetarium.konicaminolta.jp/program/mizunowakusei/)**
+  - 会場: 天空(押上) (東京・神奈川・愛知) / 状態: `NEW` / 追加日: `2026-12-10`
 
 - **[星空ピクニック in バンナ公園](https://www.walkerplus.com/event/ar1047e627449/)**
   - 会場: 各地のプラネタリウム (沖縄県) / 状態: `開催中` / 追加日: `2026-12-09`
@@ -40,17 +46,37 @@
 - **[プラネタリウムで見る「未来のスタジアム」](https://www.walkerplus.com/event/ar0833e626770/)**
   - 会場: 各地のプラネタリウム (岡山県) / 状態: `開催中` / 追加日: `2026-12-04`
 
-- **[星空案内イベント「飛鳥の宙」-KATSURAGI STAR GATE-](https://www.walkerplus.com/event/ar0729e626603/)**
-  - 会場: 各地のプラネタリウム (奈良県) / 状態: `開催中` / 追加日: `2026-12-04`
 
-- **[今夜の星空と“ショーティと魔法のサンゴ礁”](https://www.walkerplus.com/event/ar0313e626806/)**
-  - 会場: 各地のプラネタリウム (東京都) / 状態: `開催中` / 追加日: `2026-12-04`
+---
+
+## 🌟 全掲載イベント一覧 (120件)
+
+
+### [イマーシブ プラネタリウム ―北斎―](https://planetarium.konicaminolta.jp/program/immersive_hokusai/)
+- **会場**: プラネタリアTOKYO(有楽町) (東京・神奈川・愛知)
+- **期間**: 上映中（詳細は公式スケジュール参照）
+- **状態 / ジャンル**: `NEW` | `特別プログラム`
+- **概要**: 上映館/期間
+- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/program/immersive_hokusai/) (情報元: コニカミノルタ公式)
+
+
+![イマーシブ プラネタリウム ―北斎―](https://planetarium.konicaminolta.jp/wp-content/uploads/immersive_hokusai_kv_lst_1920.jpg)
 
 
 ---
 
-## 🌟 全掲載イベント一覧 (119件)
+### [水の惑星 -星の旅シリーズ-](https://planetarium.konicaminolta.jp/program/mizunowakusei/)
+- **会場**: 天空(押上) (東京・神奈川・愛知)
+- **期間**: 上映中（詳細は公式スケジュール参照）
+- **状態 / ジャンル**: `NEW` | `プラネタリウム`
+- **概要**: 上映館/期間
+- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/program/mizunowakusei/) (情報元: コニカミノルタ公式)
 
+
+![水の惑星 -星の旅シリーズ-](https://planetarium.konicaminolta.jp/wp-content/uploads/水の惑星キービジュアル_横レイアウト-.jpg)
+
+
+---
 
 ### [星空ピクニック in バンナ公園](https://www.walkerplus.com/event/ar1047e627449/)
 - **会場**: 各地のプラネタリウム (沖縄県)
@@ -143,19 +169,6 @@
 
 ---
 
-### [星空案内イベント「飛鳥の宙」-KATSURAGI STAR GATE-](https://www.walkerplus.com/event/ar0729e626603/)
-- **会場**: 各地のプラネタリウム (奈良県)
-- **期間**: 2027年2月14日(日)
-- **状態 / ジャンル**: `開催中` | `体験イベント・アクティビティ`
-- **概要**: ～一つの星空、万葉の見え方～
-- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0729e626603/) (情報元: ウォーカープラス)
-
-
-![星空案内イベント「飛鳥の宙」-KATSURAGI STAR GATE-](https://ms-cache.walkerplus.com/walkertouch/wtd/event/03/l/626603.jpg)
-
-
----
-
 ### [今夜の星空と“ショーティと魔法のサンゴ礁”](https://www.walkerplus.com/event/ar0313e626806/)
 - **会場**: 各地のプラネタリウム (東京都)
 - **期間**: 2026年12月5日(土)～2027年3月7日(日)
@@ -165,6 +178,19 @@
 
 
 ![今夜の星空と“ショーティと魔法のサンゴ礁”](https://ms-cache.walkerplus.com/walkertouch/wtd/event/06/l/626806.jpg)
+
+
+---
+
+### [星空案内イベント「飛鳥の宙」-KATSURAGI STAR GATE-](https://www.walkerplus.com/event/ar0729e626603/)
+- **会場**: 各地のプラネタリウム (奈良県)
+- **期間**: 2027年2月14日(日)
+- **状態 / ジャンル**: `開催中` | `体験イベント・アクティビティ`
+- **概要**: ～一つの星空、万葉の見え方～
+- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0729e626603/) (情報元: ウォーカープラス)
+
+
+![星空案内イベント「飛鳥の宙」-KATSURAGI STAR GATE-](https://ms-cache.walkerplus.com/walkertouch/wtd/event/03/l/626603.jpg)
 
 
 ---
@@ -380,19 +406,6 @@
 - **概要**: イベント 2026年11月27日
 - **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/event/phamcp_nail/) (情報元: コニカミノルタ公式)
 
-
-
----
-
-### [「水の惑星 -星の旅シリーズ-」](https://planetarium.konicaminolta.jp/program/mizunowakusei/)
-- **会場**: 天空(押上) (東京・神奈川・愛知)
-- **期間**: 上映中（詳細は公式スケジュール参照）
-- **状態 / ジャンル**: `NEW` | `プラネタリウム`
-- **概要**: 上映館/期間
-- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/program/mizunowakusei/) (情報元: コニカミノルタ公式)
-
-
-![「水の惑星 -星の旅シリーズ-」](https://planetarium.konicaminolta.jp/wp-content/uploads/水の惑星キービジュアル_横レイアウト-.jpg)
 
 
 ---
@@ -729,7 +742,7 @@
 
 ### [オリオン座輝く！満天の星空観察プラン](https://www.walkerplus.com/event/ar0419e614251/)
 - **会場**: 各地のプラネタリウム (山梨県)
-- **期間**: 2026年12月4日(金)～13日(日)
+- **期間**: 終了間近 2026年12月4日(金)～13日(日)
 - **状態 / ジャンル**: `開催中` | `体験イベント・アクティビティ`
 - **概要**: 南アルプスの麓で、満点の星空を眺めよう！
 - **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0419e614251/) (情報元: ウォーカープラス)
@@ -779,19 +792,6 @@
 
 ---
 
-### [倉敷科学センター 天体観望会（3月）](https://www.walkerplus.com/event/ar0833e611272/)
-- **会場**: 各地のプラネタリウム (岡山県 倉敷市)
-- **期間**: 2027年3月13日(土)
-- **状態 / ジャンル**: `開催中` | `入場無料`
-- **概要**: 季節の天体を天体望遠鏡で観測
-- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0833e611272/) (情報元: ウォーカープラス)
-
-
-![倉敷科学センター 天体観望会（3月）](https://ms-cache.walkerplus.com/walkertouch/wtd/event/72/l/611272.jpg)
-
-
----
-
 ### [倉敷科学センター 天体観望会（2月）](https://www.walkerplus.com/event/ar0833e611271/)
 - **会場**: 各地のプラネタリウム (岡山県 倉敷市)
 - **期間**: 2027年2月13日(土)
@@ -801,6 +801,19 @@
 
 
 ![倉敷科学センター 天体観望会（2月）](https://ms-cache.walkerplus.com/walkertouch/wtd/event/71/l/611271.jpg)
+
+
+---
+
+### [倉敷科学センター 天体観望会（3月）](https://www.walkerplus.com/event/ar0833e611272/)
+- **会場**: 各地のプラネタリウム (岡山県 倉敷市)
+- **期間**: 2027年3月13日(土)
+- **状態 / ジャンル**: `開催中` | `入場無料`
+- **概要**: 季節の天体を天体望遠鏡で観測
+- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0833e611272/) (情報元: ウォーカープラス)
+
+
+![倉敷科学センター 天体観望会（3月）](https://ms-cache.walkerplus.com/walkertouch/wtd/event/72/l/611272.jpg)
 
 
 ---

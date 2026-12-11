@@ -1,7 +1,7 @@
 # 🪐 プラネタリウム最新イベント・上映プログラム一覧
 
-> 最終自動更新: 2026年12月10日 18:04  
-> 掲載件数: **120** 件 (うち開催中: **56** 件)
+> 最終自動更新: 2026年12月11日 19:40  
+> 掲載件数: **121** 件 (うち開催中: **56** 件)
 
 全国の主要プラネタリウムおよびドームシアターの最新上映・特別イベント情報です。
 
@@ -49,7 +49,7 @@
 
 ---
 
-## 🌟 全掲載イベント一覧 (120件)
+## 🌟 全掲載イベント一覧 (121件)
 
 
 ### [イマーシブ プラネタリウム ―北斎―](https://planetarium.konicaminolta.jp/program/immersive_hokusai/)
@@ -169,19 +169,6 @@
 
 ---
 
-### [今夜の星空と“ショーティと魔法のサンゴ礁”](https://www.walkerplus.com/event/ar0313e626806/)
-- **会場**: 各地のプラネタリウム (東京都)
-- **期間**: 2026年12月5日(土)～2027年3月7日(日)
-- **状態 / ジャンル**: `開催中` | `体験イベント・アクティビティ`
-- **概要**: 魚たちが海を冒険する映像番組と星空解説
-- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0313e626806/) (情報元: ウォーカープラス)
-
-
-![今夜の星空と“ショーティと魔法のサンゴ礁”](https://ms-cache.walkerplus.com/walkertouch/wtd/event/06/l/626806.jpg)
-
-
----
-
 ### [星空案内イベント「飛鳥の宙」-KATSURAGI STAR GATE-](https://www.walkerplus.com/event/ar0729e626603/)
 - **会場**: 各地のプラネタリウム (奈良県)
 - **期間**: 2027年2月14日(日)
@@ -191,6 +178,19 @@
 
 
 ![星空案内イベント「飛鳥の宙」-KATSURAGI STAR GATE-](https://ms-cache.walkerplus.com/walkertouch/wtd/event/03/l/626603.jpg)
+
+
+---
+
+### [今夜の星空と“ショーティと魔法のサンゴ礁”](https://www.walkerplus.com/event/ar0313e626806/)
+- **会場**: 各地のプラネタリウム (東京都)
+- **期間**: 2026年12月5日(土)～2027年3月7日(日)
+- **状態 / ジャンル**: `開催中` | `体験イベント・アクティビティ`
+- **概要**: 魚たちが海を冒険する映像番組と星空解説
+- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0313e626806/) (情報元: ウォーカープラス)
+
+
+![今夜の星空と“ショーティと魔法のサンゴ礁”](https://ms-cache.walkerplus.com/walkertouch/wtd/event/06/l/626806.jpg)
 
 
 ---
@@ -282,19 +282,6 @@
 
 ---
 
-### [天文講演会「日食観測家のお話しと映像によるスペイン皆既日食と南極皆既日食」](https://www.walkerplus.com/event/ar0313e626125/)
-- **会場**: 各地のプラネタリウム (東京都 足立区)
-- **期間**: 2026年12月27日(日)
-- **状態 / ジャンル**: `開催中` | `入場無料`
-- **概要**: 天文講演会
-- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0313e626125/) (情報元: ウォーカープラス)
-
-
-![天文講演会「日食観測家のお話しと映像によるスペイン皆既日食と南極皆既日食」](https://ms-cache.walkerplus.com/walkertouch/wtd/event/25/l/626125.jpg)
-
-
----
-
 ### [天体観望会「冬の星空と月と惑星を見よう！」](https://www.walkerplus.com/event/ar0834e626214/)
 - **会場**: 各地のプラネタリウム (広島県)
 - **期間**: 2027年2月20日(土)
@@ -304,6 +291,19 @@
 
 
 ![天体観望会「冬の星空と月と惑星を見よう！」](https://ms-cache.walkerplus.com/walkertouch/wtd/event/14/l/626214.jpg)
+
+
+---
+
+### [天文講演会「日食観測家のお話しと映像によるスペイン皆既日食と南極皆既日食」](https://www.walkerplus.com/event/ar0313e626125/)
+- **会場**: 各地のプラネタリウム (東京都 足立区)
+- **期間**: 2026年12月27日(日)
+- **状態 / ジャンル**: `開催中` | `入場無料`
+- **概要**: 天文講演会
+- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0313e626125/) (情報元: ウォーカープラス)
+
+
+![天文講演会「日食観測家のお話しと映像によるスペイン皆既日食と南極皆既日食」](https://ms-cache.walkerplus.com/walkertouch/wtd/event/25/l/626125.jpg)
 
 
 ---
@@ -903,6 +903,19 @@
 
 
 ![イマーシブ プラネタリウム ―モネ―](https://planetarium.konicaminolta.jp/wp-content/uploads/monet_kv.jpg)
+
+
+---
+
+### [【特別上映】クイーン – QUEEN -HEAVEN-](https://planetarium.konicaminolta.jp/program/queen/)
+- **会場**: プラネタリアTOKYO(有楽町) (東京・神奈川・愛知)
+- **期間**: 上映中（詳細は公式スケジュール参照）
+- **状態 / ジャンル**: `NEW` | `特別プログラム`
+- **概要**: 上映館/期間
+- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/program/queen/) (情報元: コニカミノルタ公式)
+
+
+![【特別上映】クイーン – QUEEN -HEAVEN-](https://planetarium.konicaminolta.jp/wp-content/uploads/「QUEEN-HEAVEN-」作品写真小.jpg)
 
 
 ---

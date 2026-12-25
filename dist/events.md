@@ -1,6 +1,6 @@
 # 🪐 プラネタリウム最新イベント・上映プログラム一覧
 
-> 最終自動更新: 2026年12月24日 09:57  
+> 最終自動更新: 2026年12月25日 09:56  
 > 掲載件数: **115** 件 (うち開催中: **48** 件)
 
 全国の主要プラネタリウムおよびドームシアターの最新上映・特別イベント情報です。
@@ -9,6 +9,12 @@
 
 ## 🆕 最近追加された新着イベント（Pick Up）
 
+
+- **[水の惑星 -星の旅シリーズ-](https://planetarium.konicaminolta.jp/program/mizunowakusei_tokyo/)**
+  - 会場: 天空(押上) (東京・神奈川・愛知) / 状態: `NEW` / 追加日: `2026-12-25`
+
+- **[ギャラクマンの天文マジックプラネタリウム（1月）](https://www.walkerplus.com/event/ar0313e629423/)**
+  - 会場: 各地のプラネタリウム (東京都 足立区) / 状態: `開催中` / 追加日: `2026-12-25`
 
 - **[プラネタリウム 夢とロマンの星空散歩～冬編～](https://www.walkerplus.com/event/ar1046e629053/)**
   - 会場: 各地のプラネタリウム (鹿児島県 鹿児島市) / 状態: `開催中` / 追加日: `2026-12-23`
@@ -31,12 +37,6 @@
 - **[イマーシブ プラネタリウム ―北斎―](https://planetarium.konicaminolta.jp/program/immersive_hokusai/)**
   - 会場: プラネタリアTOKYO(有楽町) (東京・神奈川・愛知) / 状態: `NEW` / 追加日: `2026-12-10`
 
-- **[水の惑星 -星の旅シリーズ-](https://planetarium.konicaminolta.jp/program/mizunowakusei/)**
-  - 会場: 天空(押上) (東京・神奈川・愛知) / 状態: `NEW` / 追加日: `2026-12-10`
-
-- **[星空ピクニック in バンナ公園](https://www.walkerplus.com/event/ar1047e627449/)**
-  - 会場: 各地のプラネタリウム (沖縄県) / 状態: `開催中` / 追加日: `2026-12-09`
-
 - **[星空教室 ～冬の星座～](https://www.walkerplus.com/event/ar1040e627135/)**
   - 会場: 各地のプラネタリウム (福岡県 久留米市) / 状態: `開催中` / 追加日: `2026-12-08`
 
@@ -51,6 +51,32 @@
 
 ## 🌟 全掲載イベント一覧 (115件)
 
+
+### [ギャラクマンの天文マジックプラネタリウム（1月）](https://www.walkerplus.com/event/ar0313e629423/)
+- **会場**: 各地のプラネタリウム (東京都 足立区)
+- **期間**: 2027年1月24日(日)・31日(日)
+- **状態 / ジャンル**: `開催中` | `体験イベント・アクティビティ`
+- **概要**: ギャラクマンが天文マジックに挑戦。
+- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0313e629423/) (情報元: ウォーカープラス)
+
+
+![ギャラクマンの天文マジックプラネタリウム（1月）](https://ms-cache.walkerplus.com/walkertouch/wtd/event/23/l/629423.jpg)
+
+
+---
+
+### [水の惑星 -星の旅シリーズ-](https://planetarium.konicaminolta.jp/program/mizunowakusei_tokyo/)
+- **会場**: 天空(押上) (東京・神奈川・愛知)
+- **期間**: 上映中（詳細は公式スケジュール参照）
+- **状態 / ジャンル**: `NEW` | `プラネタリウム`
+- **概要**: 上映館/期間
+- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/program/mizunowakusei_tokyo/) (情報元: コニカミノルタ公式)
+
+
+![水の惑星 -星の旅シリーズ-](https://planetarium.konicaminolta.jp/wp-content/uploads/水の惑星キービジュアル_横レイアウト-.jpg)
+
+
+---
 
 ### [プラネタリウム 夢とロマンの星空散歩～冬編～](https://www.walkerplus.com/event/ar1046e629053/)
 - **会場**: 各地のプラネタリウム (鹿児島県 鹿児島市)
@@ -141,32 +167,6 @@
 
 ---
 
-### [水の惑星 -星の旅シリーズ-](https://planetarium.konicaminolta.jp/program/mizunowakusei/)
-- **会場**: 天空(押上) (東京・神奈川・愛知)
-- **期間**: 上映中（詳細は公式スケジュール参照）
-- **状態 / ジャンル**: `NEW` | `プラネタリウム`
-- **概要**: 上映館/期間
-- **公式サイト・詳細**: [こちら](https://planetarium.konicaminolta.jp/program/mizunowakusei/) (情報元: コニカミノルタ公式)
-
-
-![水の惑星 -星の旅シリーズ-](https://planetarium.konicaminolta.jp/wp-content/uploads/水の惑星キービジュアル_横レイアウト-.jpg)
-
-
----
-
-### [星空ピクニック in バンナ公園](https://www.walkerplus.com/event/ar1047e627449/)
-- **会場**: 各地のプラネタリウム (沖縄県)
-- **期間**: 終了間近 2026年12月24日(木)
-- **状態 / ジャンル**: `開催中` | `体験イベント・アクティビティ`
-- **概要**: 「スーパームーン」の観察会
-- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar1047e627449/) (情報元: ウォーカープラス)
-
-
-![星空ピクニック in バンナ公園](https://ms-cache.walkerplus.com/walkertouch/wtd/event/49/l/627449.jpg)
-
-
----
-
 ### [星空教室 ～冬の星座～](https://www.walkerplus.com/event/ar1040e627135/)
 - **会場**: 各地のプラネタリウム (福岡県 久留米市)
 - **期間**: 2027年1月24日(日)・31日(日)
@@ -245,19 +245,6 @@
 
 ---
 
-### [空と季節のコンサートvol.3「プラネタリウムで悠久の音色を楽しむ新年」編](https://www.walkerplus.com/event/ar0727e617519/)
-- **会場**: 各地のプラネタリウム (大阪府)
-- **期間**: 2027年1月17日(日)
-- **状態 / ジャンル**: `開催中` | `ライブ・音楽イベント`
-- **概要**: 見て、聴いて、季節を味わうコンサート
-- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0727e617519/) (情報元: ウォーカープラス)
-
-
-![空と季節のコンサートvol.3「プラネタリウムで悠久の音色を楽しむ新年」編](https://ms-cache.walkerplus.com/walkertouch/wtd/event/19/l/617519.jpg)
-
-
----
-
 ### [星空案内イベント「飛鳥の宙」-KATSURAGI STAR GATE-](https://www.walkerplus.com/event/ar0729e626603/)
 - **会場**: 各地のプラネタリウム (奈良県)
 - **期間**: 2027年2月14日(日)
@@ -267,6 +254,19 @@
 
 
 ![星空案内イベント「飛鳥の宙」-KATSURAGI STAR GATE-](https://ms-cache.walkerplus.com/walkertouch/wtd/event/03/l/626603.jpg)
+
+
+---
+
+### [空と季節のコンサートvol.3「プラネタリウムで悠久の音色を楽しむ新年」編](https://www.walkerplus.com/event/ar0727e617519/)
+- **会場**: 各地のプラネタリウム (大阪府)
+- **期間**: 2027年1月17日(日)
+- **状態 / ジャンル**: `開催中` | `ライブ・音楽イベント`
+- **概要**: 見て、聴いて、季節を味わうコンサート
+- **公式サイト・詳細**: [こちら](https://www.walkerplus.com/event/ar0727e617519/) (情報元: ウォーカープラス)
+
+
+![空と季節のコンサートvol.3「プラネタリウムで悠久の音色を楽しむ新年」編](https://ms-cache.walkerplus.com/walkertouch/wtd/event/19/l/617519.jpg)
 
 
 ---
